@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="EduGauge AI Prototype project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Paper assistant inserting a suggestion into a lesson plan" width="220">
 </p>
 
 <h1 align="center">EduGauge AI Prototype</h1>
